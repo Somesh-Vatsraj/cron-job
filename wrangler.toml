@@ -1,0 +1,10 @@
+name = "vercel-auto-feed-cron"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+TARGET_URL = "https://onlineupdatestm.online/api/auto-feed"
+TIMEOUT_MS = "60000"
