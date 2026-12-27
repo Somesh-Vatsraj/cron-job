@@ -6,5 +6,5 @@ compatibility_date = "2026-01-01"
 crons = ["*/15 * * * *"]
 
 [vars]
-TARGET_URL = "https://onlineupdatestm.online/api/auto-feed"
+TARGET_URL = "https://auto-post-ten-iota.vercel.app/api/auto-feed"
 TIMEOUT_MS = "60000"
