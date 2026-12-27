@@ -22,7 +22,7 @@ export default {
 };
 
 async function triggerVercelAutoFeed(env, source = 'cron') {
-  const targetUrl = env.TARGET_URL || 'https://onlineupdatestm.online/api/auto-feed';
+  const targetUrl = env.TARGET_URL || 'https://auto-post-ten-iota.vercel.app/api/auto-feed';
   const timeoutMs = Number(env.TIMEOUT_MS || 60000);
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
